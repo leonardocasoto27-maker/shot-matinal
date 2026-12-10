@@ -229,6 +229,28 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
+<!-- LCK Tracking -->
+<script defer src="https://www.lcktracking.online/t.js" data-base="https://www.lcktracking.online" data-offer="talagaco-matinal"></script>
+<script>
+(function () {
+  function withLck(cb){var n=0,t=setInterval(function(){if(window.lck&&window.lck.id){clearInterval(t);cb();}else if(++n>60)clearInterval(t);},150);}
+  function isCheckout(a){return a&&a.href&&(a.href.indexOf('pay.wiapy.com')>-1||a.href.indexOf('checkout.wiapy.com')>-1);}
+  function inject(a){try{var u=new URL(a.href);u.searchParams.set('utm_content',window.lck.id);a.href=u.toString();}catch(e){}}
+  // passada inicial: deixa os hrefs ja corretos (hover / abrir em nova aba)
+  withLck(function(){document.querySelectorAll('a[href*="wiapy.com"]').forEach(function(a){if(isCheckout(a))inject(a);});});
+  // delegacao: pega links criados depois e garante o id no clique
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a') : null;
+    if(!isCheckout(a) || !window.lck || !window.lck.id) return;
+    inject(a);
+    var v = parseFloat(a.getAttribute('data-value'));
+    var params = { currency: 'BRL' };
+    if(!isNaN(v)) params.value = v;
+    try{ window.lck.track('InitiateCheckout', params); }catch(e){}
+  }, true);
+})();
+</script>
+<!-- End LCK Tracking -->
 </head>
 <body>
 
