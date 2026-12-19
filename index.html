@@ -44,7 +44,7 @@
   .eyebrow{display:inline-block;font-family:var(--font-display);font-weight:800;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--pink-deep);background:var(--pink-soft);padding:6px 14px;border-radius:999px;margin-bottom:14px}
 
   .hero{text-align:center;padding-top:26px}
-  .hero h1{font-size:clamp(1.8rem,7vw,2.5rem);margin-bottom:10px}
+  .hero h1{font-size:clamp(1.5rem,5.8vw,2.2rem);line-height:1.15;margin-bottom:10px}
   .hero h1 .hl{color:var(--pink-deep)}
   .hero .sub{color:var(--ink-soft);font-size:1.02rem;max-width:38ch;text-wrap:balance;margin-inline:auto;margin-bottom:22px}
   .img-ph{background:repeating-linear-gradient(45deg,var(--surface-2),var(--surface-2) 14px,var(--pink-soft) 14px,var(--pink-soft) 28px);border:2px dashed var(--pink);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--pink-deep);font-family:var(--font-display);font-weight:700;font-size:.85rem;padding:18px;min-height:220px}
@@ -64,6 +64,8 @@
   @keyframes cta-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
   .cta:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 14px 30px rgba(232,89,12,.55)}
   .cta:active{transform:translateY(0) scale(.99)}
+  .cta.cta-verde{background:linear-gradient(180deg,#22c55e,#16a34a);box-shadow:0 8px 20px rgba(22,163,74,.4)}
+  .cta.cta-verde:hover{box-shadow:0 14px 30px rgba(22,163,74,.5)}
   .cta::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
   @keyframes shine{0%{left:-120%}55%,100%{left:160%}}
   @media (prefers-reduced-motion:reduce){.cta,.cta::after,.topbar .pulse{animation:none}.reveal{opacity:1!important;transform:none!important}}
@@ -281,17 +283,17 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 
 <!-- 1-6. HERO -->
 <section class="hero wrap reveal">
-  <span class="eyebrow">Tipo Ocean Drop, só que caseiro</span>
-  <h1>90 Shots Matinais Caseiros <span class="hl">Práticos e Econômicos</span></h1>
-  <p class="sub">Os mesmos ingredientes que as mulheres usam pra ter pele bonita, cabelo forte e barriga menos estufada, agora em shots caseiros prontos em minutos e por centavos a dose.</p>
+  <span class="eyebrow">Receitas da Nutri Eliane</span>
+  <h1>Melhore seu intestino, sua pele e sua disposição com <span class="hl">200 receitas de shots matinais</span> fáceis de fazer em casa.</h1>
+  <p class="sub">Cuide da sua saúde de dentro para fora com receitas fáceis para deixar prontos na geladeira.</p>
 
-  <img class="hero-img" src="img/hero.jpg" alt="Nutri Eliane com o ebook 90 Shots Matinais Caseiros e garrafinhas de shot" width="1672" height="941" fetchpriority="high">
+  <img class="hero-img" src="img/hero-200.jpg" alt="Nutri Eliane com o ebook 200 Shots Matinais Caseiros e garrafinhas de shot" width="1672" height="941" fetchpriority="high">
 
   <div class="price-card">
     <p class="from">De R$ 97,00</p>
     <p class="only">por apenas</p>
     <p class="big"><small>R$</small>10<small>,00</small></p>
-    <a href="#planos" class="cta">Quero meus 90 shots</a>
+    <a href="#planos" class="cta cta-verde">Quero as receitas →</a>
     <div class="trust">
       <span>⚡ Acesso Imediato</span>
       <span>🔒 Compra <b>100% Segura</b></span>
@@ -559,7 +561,7 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 
 <footer class="wrap">
   <div class="fbrand">90 SHOTS MATINAIS CASEIROS</div>
-  <p>As informações disponibilizadas neste site não substituem o acompanhamento médico ou nutricional personalizado. Os shots não são medicamento e não tratam nem curam doenças. Os resultados individuais podem variar. Ocean Drop é marca de seus respectivos donos, citada apenas como comparação de categoria; este produto não tem relação com ela.</p>
+  <p>As informações disponibilizadas neste site não substituem o acompanhamento médico ou nutricional personalizado. Os shots não são medicamento e não tratam nem curam doenças. Os resultados individuais podem variar.</p>
   <p>© 2026 90 Shots Matinais Caseiros · Todos os direitos reservados.</p>
 </footer>
 
