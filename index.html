@@ -210,29 +210,6 @@
     .bonus .bimg{width:180px;max-width:75%}
     .bonus .bprice{justify-content:center}
   }
-
-  /* ---- depoimentos ---- */
-  .dep-sec .sec-title .hl{color:var(--pink-deep)}
-  .dep-wrap{position:relative;margin:0 calc(-1 * max(18px,env(safe-area-inset-left,0px)))}
-  .dep-car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px max(18px,env(safe-area-inset-left,0px)) 14px}
-  .dep-car::-webkit-scrollbar{display:none}
-  .dep-card{flex:0 0 min(70vw,280px);aspect-ratio:600/920;scroll-snap-align:center;border-radius:20px;overflow:hidden;background:#121216;box-shadow:var(--shadow-lg);cursor:zoom-in}
-  .dep-card img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-  .dep-nav{position:absolute;top:50%;transform:translateY(-60%);width:38px;height:38px;border-radius:50%;border:none;background:#fff;color:var(--pink-deep);font-size:1.5rem;font-weight:800;box-shadow:var(--shadow);cursor:pointer;z-index:2}
-  .dep-nav.prev{left:6px}.dep-nav.next{right:6px}
-  .dep-nav:disabled{opacity:.35}
-  .dep-dots{display:flex;justify-content:center;gap:6px;margin:2px 0 6px}
-  .dep-dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}
-  .dep-dots i.on{background:var(--pink-deep);width:18px;border-radius:6px}
-  .dep-dica{text-align:center;color:var(--ink-soft);font-size:.82rem;margin-bottom:22px}
-  .dep-video{max-width:320px;margin:0 auto 22px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px;box-shadow:var(--shadow)}
-  .dep-video p{text-align:center;font-weight:800;color:var(--pink-deep);font-size:.95rem;margin:0 0 8px}
-  .dep-video video{display:block;width:100%;aspect-ratio:9/16;border-radius:12px;background:#000}
-  .dep-play{position:relative}
-  .dep-play button{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;padding:14px 20px;border:none;border-radius:999px;background:var(--pink-deep);color:#fff;font-family:var(--font-display);font-weight:800;font-size:1.05rem;box-shadow:var(--shadow-lg);cursor:pointer}
-  .dep-play.tocando button{display:none}
-  .dep-card,.dep-card img,#lightbox img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}
-  .dep-card img{pointer-events:none}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;1,700&display=swap">
 <!-- Utmify UTMs -->
@@ -287,7 +264,7 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
   <h1>Melhore seu intestino, sua pele e sua disposição com <span class="hl">200 receitas de shots matinais</span> fáceis de fazer em casa.</h1>
   <p class="sub">Cuide da sua saúde de dentro para fora com receitas fáceis para deixar prontos na geladeira.</p>
 
-  <img class="hero-img" src="img/hero-200.jpg" alt="Nutri Eliane com o ebook 200 Shots Matinais Caseiros e garrafinhas de shot" width="1672" height="941" fetchpriority="high">
+  <img class="hero-img" src="hero-200.jpg" alt="Nutri Eliane com o ebook 200 Shots Matinais Caseiros e garrafinhas de shot" width="1672" height="941" fetchpriority="high">
 
   <div class="price-card">
     <p class="from">De R$ 97,00</p>
@@ -490,38 +467,6 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
   </div>
 </section>
 
-
-<!-- DEPOIMENTOS -->
-<section class="wrap reveal dep-sec" id="depoimentos">
-  <h2 class="sec-title">Quem comprou, <span class="hl">aprovou</span> 💛</h2>
-  <p class="sec-sub">Mensagens reais de clientes que já receberam o material e estão preparando as receitas em casa.</p>
-  <div class="dep-wrap">
-    <button class="dep-nav prev" aria-label="Depoimento anterior">‹</button>
-    <div class="dep-car" id="depCar">
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-01.jpg" alt="Depoimento de cliente 1"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-02.jpg" alt="Depoimento de cliente 2"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-03.jpg" alt="Depoimento de cliente 3"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-04.jpg" alt="Depoimento de cliente 4"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-05.jpg" alt="Depoimento de cliente 5"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-06.jpg" alt="Depoimento de cliente 6"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-07.jpg" alt="Depoimento de cliente 7"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-08.jpg" alt="Depoimento de cliente 8"></div>
-      <div class="dep-card"><img loading="lazy" draggable="false" src="img/depoimentos/card-09.jpg" alt="Depoimento de cliente 9"></div>
-    </div>
-    <button class="dep-nav next" aria-label="Próximo depoimento">›</button>
-  </div>
-  <div class="dep-dots" id="depDots"></div>
-  <p class="dep-dica">← Arraste para ver mais · toque para ampliar →</p>
-  <div class="dep-video">
-    <p>🔊 Ouça o áudio que uma cliente mandou</p>
-    <div class="dep-play" id="depPlay">
-      <video controls playsinline preload="metadata" poster="img/depoimentos/video-poster.jpg" src="img/depoimentos/video-dra-leticia.mp4"></video>
-      <button type="button">▶ Toque para ouvir</button>
-    </div>
-  </div>
-  <a href="#planos" class="cta">Quero meus 90 shots</a>
-</section>
-
 <!-- 13. GUARANTEE -->
 <section class="wrap reveal">
   <div class="guarantee">
@@ -708,33 +653,6 @@ var io=new IntersectionObserver(function(entries){
   entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-
-// depoimentos: carrossel (arrastar, setas, bolinhas) + toque no card abre o lightbox
-(function(){
-  var car=document.getElementById('depCar'); if(!car) return;
-  var cards=[].slice.call(car.children), dots=document.getElementById('depDots');
-  var prev=document.querySelector('.dep-nav.prev'), next=document.querySelector('.dep-nav.next');
-  cards.forEach(function(){dots.appendChild(document.createElement('i'));});
-  function atual(){var c=car.scrollLeft+car.clientWidth/2,m=0,d=1e9;cards.forEach(function(k,i){var x=Math.abs(k.offsetLeft+k.offsetWidth/2-c);if(x<d){d=x;m=i;}});return m;}
-  function marca(){var i=atual();[].forEach.call(dots.children,function(d,j){d.className=j===i?'on':'';});prev.disabled=i===0;next.disabled=i===cards.length-1;}
-  function vai(i){var k=cards[Math.max(0,Math.min(cards.length-1,i))];car.scrollTo({left:k.offsetLeft-(car.clientWidth-k.offsetWidth)/2,behavior:'smooth'});}
-  prev.addEventListener('click',function(){vai(atual()-1);});
-  next.addEventListener('click',function(){vai(atual()+1);});
-  car.addEventListener('scroll',function(){clearTimeout(car._t);car._t=setTimeout(marca,60);},{passive:true});
-  marca();
-  var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');
-  cards.forEach(function(card){
-    card.addEventListener('click',function(){var img=card.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lb.classList.add('open');});
-  });
-  [car,lb].forEach(function(el){
-    el.addEventListener('contextmenu',function(e){e.preventDefault();});
-    el.addEventListener('dragstart',function(e){e.preventDefault();});
-  });
-  var box=document.getElementById('depPlay'),v=box.querySelector('video');
-  function tocar(){v.muted=false;v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){});box.classList.add('tocando');}
-  box.querySelector('button').addEventListener('click',tocar);
-  v.addEventListener('play',function(){v.muted=false;if(v.volume<0.5)v.volume=1;box.classList.add('tocando');});
-})();
 </script>
 </body>
 </html>
