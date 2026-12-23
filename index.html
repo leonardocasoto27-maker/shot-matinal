@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>90 Shots Matinais Caseiros</title>
+<title>200 Shots Matinais Caseiros</title>
 <style>
   /* Mesmo template da página dos 90 Iogurtes, só a paleta mudou (laranja/cúrcuma) */
   :root{
@@ -54,11 +54,8 @@
   .bonus .bimg img{width:100%;height:auto;object-fit:contain;display:block;border-radius:12px}
   .plan-img{width:100%;height:auto;display:block;margin:0 auto 16px;border-radius:14px;position:relative}
 
-  .price-card{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 20px;margin-top:22px;border:1px solid var(--line)}
-  .price-card .from{color:var(--ink-soft);text-decoration:line-through;font-size:1rem;font-weight:700}
-  .price-card .only{color:var(--ink-soft);font-size:.9rem;margin-top:2px}
-  .price-card .big{font-family:var(--font-display);font-weight:800;color:var(--pink-deep);font-size:3.2rem;line-height:1;margin:4px 0 2px}
-  .price-card .big small{font-size:1.1rem;vertical-align:super;margin-right:2px}
+  .hero-cta{margin-top:22px}
+  #planos{scroll-margin-top:50px}
 
   .cta{display:block;width:100%;background:linear-gradient(180deg,#ffa24a,var(--pink-deep));color:#fff;font-family:var(--font-display);font-weight:800;font-size:1.08rem;text-align:center;text-transform:uppercase;letter-spacing:.4px;border:none;border-radius:999px;padding:17px 20px;margin-top:16px;cursor:pointer;box-shadow:0 8px 20px rgba(232,89,12,.4);position:relative;overflow:hidden;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease;animation:cta-breathe 2.4s ease-in-out infinite}
   @keyframes cta-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
@@ -131,20 +128,6 @@
 
   .plans{display:flex;flex-direction:column;gap:20px;margin-top:30px}
   .plan{border-radius:22px;padding:24px 20px;position:relative;background:var(--surface);border:1px solid var(--line)}
-  .plan.basic{background:#F3F4F4;border:1px solid #DADDDD;box-shadow:none;padding:20px 18px}
-  .plan.basic .plan-name{color:#8A9294;font-size:1.05rem}
-  .plan.basic .plan-sub{color:#9AA1A3;margin-bottom:12px}
-  .plan.basic ul{gap:7px;margin-bottom:14px}
-  .plan.basic ul li{color:#7A8385;font-size:.82rem}
-  .plan.basic ul li .ic{color:#9AA1A3}
-  .plan.basic ul li.no{color:#A9AFB0;text-decoration:line-through}
-  .plan.basic ul li.no .ic{color:#C96A6A;text-decoration:none}
-  .plan.basic .pfrom{color:#9AA1A3}
-  .plan.basic .pbig{color:#6F7779;font-size:2rem}
-  .plan.basic .micro span{background:#E7E9E9;color:#8A9294}
-  .plan.basic .cta.ghost{background:#fff;color:#6F7779;border:2px solid #C9CDCE;box-shadow:none;animation:none;font-size:.92rem;padding:13px 18px}
-  .plan.basic .cta.ghost::after{display:none}
-  .plan.basic .cta.ghost:hover{background:#FAFAFA;transform:none;box-shadow:none}
   .plan.premium{background:linear-gradient(170deg,#fff,var(--pink-soft));border:2.5px solid var(--pink);box-shadow:var(--shadow-lg);transform:scale(1.02);padding-top:34px}
   .plan.premium .plan-name{color:var(--pink-deep)}
   .plan.premium .pbig{color:var(--pink-deep);text-shadow:0 2px 16px rgba(255,138,31,.25)}
@@ -193,16 +176,6 @@
 
   .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
-
-  .upsell .close{z-index:1}
-  .plan.upsell-box{width:100%;max-width:420px;max-height:100%;overflow-y:auto;transform:none;padding:20px 18px;animation:upsell-in .25s ease}
-  @keyframes upsell-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-  .upsell-badge{width:fit-content;margin:0 auto 8px;background:var(--pink-deep);color:#fff;font-family:var(--font-display);font-weight:700;font-size:.74rem;padding:4px 12px;border-radius:999px}
-  .upsell-box .plan-sub{margin-bottom:12px}
-  .upsell-box ul{gap:6px;margin-bottom:14px}
-  .upsell-box ul li{font-size:.84rem}
-  .upsell-recusar{display:block;margin-top:14px;text-align:center;font-size:.82rem;font-weight:600;color:var(--ink-soft);text-decoration:underline}
-  @media (prefers-reduced-motion:reduce){.plan.upsell-box{animation:none}}
 
   @media (max-width:380px){
     .benefits{grid-template-columns:1fr}
@@ -266,10 +239,7 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 
   <img class="hero-img" src="hero-200.jpg" alt="Nutri Eliane com o ebook 200 Shots Matinais Caseiros e garrafinhas de shot" width="1672" height="941" fetchpriority="high">
 
-  <div class="price-card">
-    <p class="from">De R$ 97,00</p>
-    <p class="only">por apenas</p>
-    <p class="big"><small>R$</small>10<small>,00</small></p>
+  <div class="hero-cta">
     <a href="#planos" class="cta cta-verde">Quero as receitas →</a>
     <div class="trust">
       <span>⚡ Acesso Imediato</span>
@@ -299,7 +269,7 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 <!-- 8. CATEGORIES -->
 <section class="wrap reveal">
   <h2 class="sec-title">Veja o que você recebe</h2>
-  <p class="sec-sub">90 receitas em 7 categorias, com ingredientes, medidas, dose, rendimento, tempo de preparo, quanto dura, substituições e passo a passo.</p>
+  <p class="sec-sub">200 receitas organizadas por categoria, com ingredientes, medidas, dose, rendimento, tempo de preparo, quanto dura, substituições e passo a passo.</p>
   <div class="chips">
     <span class="chip">Suaves para Iniciantes</span>
     <span class="chip">Cítricos e Vitamina C</span>
@@ -421,19 +391,18 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 
 <!-- 12. PLANS -->
 <section id="planos" class="wrap reveal">
-  <h2 class="sec-title">ESCOLHA SEU PLANO</h2>
+  <h2 class="sec-title">GARANTA SUAS 200 RECEITAS</h2>
   <p class="sec-sub">Oferta especial por tempo limitado · Entrega digital no e-mail e WhatsApp</p>
 
   <div class="plans">
     <div class="plan premium">
       <div class="glow"></div>
-      <div class="ribbon">⭐ Mais Recomendado · Super Oferta</div>
+      <div class="ribbon">⭐ Pacote Completo · Super Oferta</div>
       <h3 class="plan-name">200 SHOTS MATINAIS PREMIUM</h3>
       <p class="plan-sub">O pacote completo pra nunca mais repetir o mesmo shot</p>
       <img class="plan-img" src="img/kit-premium.jpg" alt="Kit 200 Shots Matinais Premium com os 6 bônus" width="1536" height="1024" loading="lazy">
       <ul>
         <li><span class="ic">✔</span> 200 Shots Matinais Caseiros</li>
-        <li><span class="ic">✔</span> 110 shots extras além do Plano Básico</li>
         <li><span class="ic">✔</span> Acesso Vitalício + Atualizações Gratuitas</li>
         <li><span class="ic">✔</span> Entrega Imediata no E-mail + WhatsApp</li>
         <li><span class="ic gift">🎁</span> Bônus 1: Sabor Perfeito</li>
@@ -447,22 +416,6 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
       <p class="pbig"><small>R$</small> 19<small>,90</small></p>
       <a href="https://pay.wiapy.com/sVcNf-yh94w" class="cta" data-value="19.90">Comprar agora</a>
       <p class="micro"><span>🔒 Compra Segura</span><span>⚡ Acesso Imediato</span><span>🛡️ 30 Dias de Garantia</span></p>
-    </div>
-
-    <div class="plan basic">
-      <h3 class="plan-name">PLANO BÁSICO</h3>
-      <p class="plan-sub">Só o essencial</p>
-      <ul>
-        <li><span class="ic">✔</span> 90 Shots Matinais</li>
-        <li><span class="ic">✔</span> Entrega no E-mail + WhatsApp</li>
-        <li class="no"><span class="ic">✕</span> 110 shots extras</li>
-        <li class="no"><span class="ic">✕</span> 6 bônus exclusivos</li>
-        <li class="no"><span class="ic">✕</span> Atualizações gratuitas</li>
-      </ul>
-      <p class="pfrom"><s>De R$ 97,00</s> • Pagamento Único</p>
-      <p class="pbig"><small>R$</small> 10<small>,00</small></p>
-      <a href="https://pay.wiapy.com/i-826divPo" class="cta ghost" id="btnBasico" data-value="10">Comprar básico</a>
-      <p class="micro"><span>🔒 Compra Segura</span><span>🛡️ 30 Dias de Garantia</span></p>
     </div>
   </div>
 </section>
@@ -499,44 +452,18 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
 <!-- 15. FINAL -->
 <section class="wrap final reveal">
   <span class="eyebrow">Ainda não garantiu sua oferta?</span>
-  <h2 class="sec-title">90 Shots Matinais Caseiros</h2>
+  <h2 class="sec-title">200 Shots Matinais Caseiros</h2>
   <p class="sec-sub">Práticos, econômicos e prontos na geladeira pra começar o seu dia.</p>
   <a href="#planos" class="cta">Quero começar amanhã cedo</a>
 </section>
 
 <footer class="wrap">
-  <div class="fbrand">90 SHOTS MATINAIS CASEIROS</div>
+  <div class="fbrand">200 SHOTS MATINAIS CASEIROS</div>
   <p>As informações disponibilizadas neste site não substituem o acompanhamento médico ou nutricional personalizado. Os shots não são medicamento e não tratam nem curam doenças. Os resultados individuais podem variar.</p>
-  <p>© 2026 90 Shots Matinais Caseiros · Todos os direitos reservados.</p>
+  <p>© 2026 200 Shots Matinais Caseiros · Todos os direitos reservados.</p>
 </footer>
 
 <div class="lightbox" id="lightbox"><button class="close" id="lbClose" aria-label="Fechar">×</button><img id="lbImg" src="" alt=""></div>
-
-<!-- POPUP DE DESCONTO (abre ao clicar no Plano Básico) -->
-<div class="lightbox upsell" id="upsell" role="dialog" aria-modal="true" aria-labelledby="upsellTitulo">
-  <button class="close" id="upsellClose" aria-label="Fechar">×</button>
-  <div class="plan premium upsell-box">
-    <p class="upsell-badge">🎁 Desconto liberado pra você</p>
-    <h3 class="plan-name" id="upsellTitulo">Leve o Plano Completo por só R$ 5,90 a mais</h3>
-    <p class="plan-sub">Em vez de 90 shots, você recebe tudo isto:</p>
-    <ul>
-      <li><span class="ic">✔</span> 200 Shots Matinais Caseiros</li>
-      <li><span class="ic">✔</span> 110 shots extras além do Plano Básico</li>
-      <li><span class="ic">✔</span> Acesso Vitalício + Atualizações Gratuitas</li>
-      <li><span class="ic">✔</span> Entrega Imediata no E-mail + WhatsApp</li>
-      <li><span class="ic gift">🎁</span> Bônus 1: Sabor Perfeito</li>
-      <li><span class="ic gift">🎁</span> Bônus 2: Guia "Qual Shot Eu Tomo?"</li>
-      <li><span class="ic gift">🎁</span> Bônus 3: Adianta a Semana em 1 Hora</li>
-      <li><span class="ic gift">🎁</span> Bônus 4: 70 Sucos Verdes e Funcionais</li>
-      <li><span class="ic gift">🎁</span> Bônus 5: 70 Águas Saborizadas e Chás Gelados</li>
-      <li><span class="ic gift">🎁</span> Bônus 6: 70 Smoothies Detox</li>
-    </ul>
-    <p class="pfrom"><s>De R$ 19,90</s> • Pagamento Único</p>
-    <p class="pbig"><small>R$</small> 15<small>,90</small></p>
-    <a href="https://pay.wiapy.com/g-brVVSI6oK" class="cta" data-value="15.90">Quero com desconto</a>
-    <a href="https://pay.wiapy.com/i-826divPo" class="upsell-recusar">Não, quero só o Plano Básico por R$ 10,00</a>
-  </div>
-</div>
 
 <script>
 (function(){
@@ -598,28 +525,6 @@ src="https://www.facebook.com/tr?id=1213626317659691&ev=PageView&noscript=1"
   if(lbClose)lbClose.addEventListener('click',closeLb);
   if(lb)lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
-})();
-
-(function(){
-  var btn=document.getElementById('btnBasico');
-  var pop=document.getElementById('upsell');
-  var close=document.getElementById('upsellClose');
-  if(!btn||!pop)return;
-  function fechar(){
-    if(!pop.classList.contains('open'))return;
-    pop.classList.remove('open');
-    document.body.style.overflow='';
-    btn.focus();
-  }
-  btn.addEventListener('click',function(ev){
-    ev.preventDefault();
-    pop.classList.add('open');
-    document.body.style.overflow='hidden';
-    close.focus();
-  });
-  close.addEventListener('click',fechar);
-  pop.addEventListener('click',function(e){if(e.target===pop)fechar();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar();});
 })();
 
 document.querySelectorAll('.faq-q').forEach(function(b){
